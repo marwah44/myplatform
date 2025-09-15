@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>series</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <style>
+
+        body {
+            background-image: url(image.png);
+            background-size: cover;
+            background-attachment: fixed;
+          
+           
+        }
+
+
+        a {
+            text-decoration: none;
+            font-size: x-large;
+            font-family: 'Roboto Slab', serif;
+            color: black;
+            object-fit:scale-down;
+        }
+        a:hover{
+            object-fit:fill;
+            opacity:1;
+        }
+
+        .d1 {
+            background-color: rgb(255 255 255 / 0.50);
+            background-repeat: no-repeat;
+            width: 160px;
+            height: 600px;
+            text-align: center;
+            border-radius: 20px;
+            box-shadow:0 1px 20px 0 rgb(46,61,73,.2);
+        }
+
+        .d2 {
+            background-color: rgb(255 255 255 / 0.00);
+            text-indent: 10px;
+           
+            padding-right: 50%;
+            float: left;
+        }
+
+            .d2 div {
+                padding-top: 10px;
+                padding-bottom: 10px;
+                width: 25%;
+                float: left;
+            }
+
+        .d3 {
+            position: absolute;
+            right: 40px;
+            top: 20px;
+            word-spacing: 10px;
+        }
+
+       
+            .signin{
+                border:5px solid #ffffff;
+                background-color:white;
+                height:30px;
+                width:70px;
+                color:rgb(31 40 142);
+                font-size:1em;
+            }
+        .select {
+            border: 3px solid #ffffff;
+            background-color: white;
+            height: 30px;
+            width: 70px;
+            color: black;
+            font-size: 1em;
+            text-align:center;
+            
+        } 
+        .logo {
+    
+    padding-top: 25px;
+    padding-left: 25px;
+
+       }
+       #imglink{
+        border-radius: 10px;
+            object-fit: fill;
+       }
+       #imglink:hover {
+                opacity: 1;
+                object-fit: fill;
+            }
+            #s1{ background-color: F2ECE4;
+    border-radius: 20px;}
+    .user {border-radius: 20px;
+                  padding: 5px 20px;width: 200px; border-color: D9D9D9;border: 0px;background-color:D9D9D9 ;}  
+                  .dd1{width: 380px; height: 450px;position: absolute;
+     background-color:rgb(242, 236, 228); border-radius: 20px;align-items: center;}
+
+
+
+
+
+
+    
+       
+
+    </style>
+
+</head>
+<body>
+ 
+
+
+    <div class="d2">
+
+        <a href="home.html" id="imglink"><img id="imglink"  src="logo.png" alt="" width="140px" height="50px"></a>
+
+        <span class="material-symbols-outlined">
+            search
+        </span>
+
+    </div>
+    <div class="d3">
+        <select class="select" id="s1">
+            <option >EN</option>
+            <option >Ar</option>
+            <option >Fr</option>
+
+        </select>
+
+        <a class="signin" id="s1" href="signin.html">Signin</a>
+    </div>
+
+
+    <br />
+    <br />
+    <br /><br /><br />
+
+
+                <div class="d1">
+                    <br /> <br />
+                    <a href="home.html">Home</a> <br /><br /> <br />
+                  
+                    <a href="Movies.html">Movies</a> 
+                    
+                    <br /><br /> <br />
+                    <a href="series.html">Series</a> <br /><br /> <br />
+                    <a href="settings.html"><b>Settings </b></a> <br />
+                    <span class="material-symbols-outlined">
+                        horizontal_rule
+                    </span> <br /><br />
+                </div>
+                <div class="dd1" style=" left: 300px; top: 105px; ">
+      <div style="width: 380px; height: 450px;text-align: center;">
+            
+     <form action=""><br>
+        <h3 id="setting">User Settings</h3><br>
+        
+                  <input class="user" type="text" placeholder="First name" > <br><br>
+                  <input class="user" type="text" placeholder="Last name" > <br><br>
+                  <input class="user" type="text" placeholder="Email" > <br><br>
+                  <input class="user" type="text" placeholder="Phone number"> <br><br>
+                  <input class="user" type="text" placeholder="Date Of Birth: YYYY-MM-DD"> <br><br>
+                 
+
+                <input class="user" type="password" placeholder=" new password"  ><br><br>
+                  <input class="user" type="password" placeholder=" confirm password"><br><br>
+
+
+                <input type="button" onclick="savealert()" value="Save" style="background-color: black;color:#C7CDBE;
+                padding: 5px 20px;text-align: center; font-size: 16px; border-radius: 20px;width: 200px;">
+                <br><br><br>
+
+
+
+
+                
+            </form>
+            
+        
+      </div>
+    </div>
+    <div style=" left: 800px; top: 105px;" class="dd1">
+     <div style="width: 380px; height: 450px;text-align: center;align-items: center;">
+        <form action="" style="align-items: center;"><br>
+        <h3 id="setting">Payment</h3><br>
+        <img src="mastercard.png" alt="" width="70px" height="50px">
+        <img src="visa.png" alt="" width="70px" height="50px"><br><br>
+        <input class="user" type="text" placeholder="Name On Card" > <br><br>
+        <input class="user" type="text" placeholder="Card Number" > <br><br>
+        <input class="user" type="text" placeholder="Expiry Date: YY-MM" > <br><br>
+        <input class="user" type="text" placeholder="CVV" > <br><br>
+        <input class="user" type="text" placeholder="ZIP/Postal Code "> <br><br>
+        <input type="button" onclick="savealert()" value="Save" style="background-color: black;color:#C7CDBE;
+                padding: 5px 20px;text-align: center; font-size: 16px; border-radius: 20px;width: 200px;">
+                <br><br><br>
+
+        </form></div>
+    </div>
+    <div style=" left: 550px; top: 580px;" class="dd1">
+     <div style="width: 380px; height: 500px;text-align: center;align-items: center;">
+        <form action="" style="align-items: center;"><br>
+            <h3 id="setting">Video & Sound</h3><br>
+            <div>
+              <p id="setting">Video Quality:<select id="s1">
+                <option>Auto</option>
+                <option >4k</option>
+                <option >2k</option>
+                <option >FHD</option>
+                <option >HD</option> 
+            </select></p>
+                <p id="setting">Auto play:<input type="radio" id="s1" name="1" >On
+                    <input type="radio" id="s1" name="1">Off</p>
+         
+            </select></p>
+            </div><br>
+            <h3 id="setting">Subtitles</h3>
+            <p id="setting">Subtitles:<input type="radio" id="s1" name="1" >On<input type="radio" id="s1" name="1">Off</p>
+    
+            <p id="setting">Language:<select id="s1">
+                <option >Auto</option>
+                <option >Ar</option>
+                <option >En</option>
+                <option >Fr</option>
+                 
+            </select></p>
+            <p id="setting">Font Size:<select id="s1">
+                <option >Small</option>
+                <option >Medium</option>
+                <option >Large</option>
+                 
+            </select></p>
+            <p id="setting">Font Style:<select id="s1">
+                <option >Bold</option>
+                <option >Italic</option> 
+            </select></p>
+            <input type="button" onclick="savealert()" value="Save" style="background-color: black;color:#C7CDBE;
+            padding: 5px 20px;text-align: center; font-size: 16px; border-radius: 20px;width: 200px;">
+            <br><br><br>
+        
+
+
+</body>
+<script src="script.js"></script>
+</html>
